@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "introduction-and-overview",
+    "ok": true,
+    "size": 142242,
+    "images": 24
+  },
+  {
+    "slug": "visual-search-system",
+    "ok": true,
+    "size": 186408,
+    "images": 24
+  },
+  {
+    "slug": "google-street-view-blurring-system",
+    "ok": true,
+    "size": 133922,
+    "images": 12
+  },
+  {
+    "slug": "youtube-video-search",
+    "ok": true,
+    "size": 105300,
+    "images": 19
+  },
+  {
+    "slug": "harmful-content-detection",
+    "ok": true,
+    "size": 101923,
+    "images": 19
+  },
+  {
+    "slug": "video-recommendation-system",
+    "ok": true,
+    "size": 145421,
+    "images": 26
+  },
+  {
+    "slug": "event-recommendation-system",
+    "ok": true,
+    "size": 122843,
+    "images": 22
+  },
+  {
+    "slug": "ad-click-prediction-on-social-platforms",
+    "ok": true,
+    "size": 153220,
+    "images": 18
+  },
+  {
+    "slug": "similar-listings-on-vacation-rental-platforms",
+    "ok": true,
+    "size": 122227,
+    "images": 11
+  },
+  {
+    "slug": "personalized-news-feed",
+    "ok": true,
+    "size": 80100,
+    "images": 13
+  },
+  {
+    "slug": "people-you-may-know",
+    "ok": true,
+    "size": 104845,
+    "images": 21
+  }
+]

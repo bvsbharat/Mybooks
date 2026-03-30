@@ -1,0 +1,76 @@
+[
+  {
+    "slug": "what-is-an-object-oriented-design-interview",
+    "ok": true,
+    "size": 9415,
+    "images": 2
+  },
+  {
+    "slug": "a-framework-for-the-ood-interview",
+    "ok": true,
+    "size": 28671,
+    "images": 6
+  },
+  {
+    "slug": "oop-fundamentals",
+    "ok": true,
+    "size": 67850,
+    "images": 10
+  },
+  {
+    "slug": "design-a-parking-lot",
+    "ok": true,
+    "size": 75411,
+    "images": 17
+  },
+  {
+    "slug": "design-a-movie-ticket-booking-system",
+    "ok": false
+  },
+  {
+    "slug": "design-a-unix-file-search-system",
+    "ok": false
+  },
+  {
+    "slug": "design-a-vending-machine",
+    "ok": true,
+    "size": 61729,
+    "images": 16
+  },
+  {
+    "slug": "design-an-elevator-system",
+    "ok": true,
+    "size": 63028,
+    "images": 13
+  },
+  {
+    "slug": "design-a-grocery-store-system",
+    "ok": false
+  },
+  {
+    "slug": "design-a-tic-tac-toe-game",
+    "ok": true,
+    "size": 54644,
+    "images": 13
+  },
+  {
+    "slug": "design-a-blackjack-game",
+    "ok": true,
+    "size": 78835,
+    "images": 13
+  },
+  {
+    "slug": "design-a-shipping-locker-system",
+    "ok": false
+  },
+  {
+    "slug": "design-an-atm-system",
+    "ok": false
+  },
+  {
+    "slug": "design-a-restaurant-management-system",
+    "ok": true,
+    "size": 76125,
+    "images": 14
+  }
+]

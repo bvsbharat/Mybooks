@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "introduction-and-overview",
+    "ok": true,
+    "size": 146508,
+    "images": 24
+  },
+  {
+    "slug": "gmail-smart-compose",
+    "ok": true,
+    "size": 151182,
+    "images": 45
+  },
+  {
+    "slug": "google-translate",
+    "ok": true,
+    "size": 96660,
+    "images": 28
+  },
+  {
+    "slug": "chatgpt-personal-assistant-chatbot",
+    "ok": true,
+    "size": 266273,
+    "images": 43
+  },
+  {
+    "slug": "image-captioning",
+    "ok": true,
+    "size": 67058,
+    "images": 18
+  },
+  {
+    "slug": "retrieval-augmented-generation",
+    "ok": true,
+    "size": 106045,
+    "images": 28
+  },
+  {
+    "slug": "realistic-face-generation",
+    "ok": true,
+    "size": 148209,
+    "images": 21
+  },
+  {
+    "slug": "high-resolution-image-synthesis",
+    "ok": true,
+    "size": 104274,
+    "images": 17
+  },
+  {
+    "slug": "text-to-image-generation",
+    "ok": true,
+    "size": 170953,
+    "images": 24
+  },
+  {
+    "slug": "personalized-headshot-generation",
+    "ok": true,
+    "size": 94316,
+    "images": 19
+  },
+  {
+    "slug": "text-to-video-generation",
+    "ok": true,
+    "size": 78822,
+    "images": 25
+  }
+]

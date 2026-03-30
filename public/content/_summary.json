@@ -1,0 +1,988 @@
+{
+  "system-design-interview": [
+    {
+      "slug": "foreword",
+      "ok": true,
+      "size": 2547,
+      "images": 0
+    },
+    {
+      "slug": "join-discord-community",
+      "ok": true,
+      "size": 619,
+      "images": 0
+    },
+    {
+      "slug": "scale-from-zero-to-millions-of-users",
+      "ok": true,
+      "size": 87148,
+      "images": 23
+    },
+    {
+      "slug": "back-of-the-envelope-estimation",
+      "ok": true,
+      "size": 11472,
+      "images": 1
+    },
+    {
+      "slug": "a-framework-for-system-design-interviews",
+      "ok": true,
+      "size": 26379,
+      "images": 4
+    },
+    {
+      "slug": "design-a-rate-limiter",
+      "ok": true,
+      "size": 66567,
+      "images": 17
+    },
+    {
+      "slug": "design-consistent-hashing",
+      "ok": true,
+      "size": 34323,
+      "images": 15
+    },
+    {
+      "slug": "design-a-key-value-store",
+      "ok": true,
+      "size": 58228,
+      "images": 21
+    },
+    {
+      "slug": "design-a-unique-id-generator-in-distributed-systems",
+      "ok": true,
+      "size": 20022,
+      "images": 7
+    },
+    {
+      "slug": "design-a-url-shortener",
+      "ok": true,
+      "size": 29947,
+      "images": 8
+    },
+    {
+      "slug": "design-a-web-crawler",
+      "ok": true,
+      "size": 42677,
+      "images": 10
+    },
+    {
+      "slug": "design-a-notification-system",
+      "ok": true,
+      "size": 50121,
+      "images": 14
+    },
+    {
+      "slug": "design-a-news-feed-system",
+      "ok": true,
+      "size": 28420,
+      "images": 7
+    },
+    {
+      "slug": "design-a-chat-system",
+      "ok": true,
+      "size": 73258,
+      "images": 19
+    },
+    {
+      "slug": "design-a-search-autocomplete-system",
+      "ok": true,
+      "size": 52071,
+      "images": 15
+    },
+    {
+      "slug": "design-youtube",
+      "ok": true,
+      "size": 83578,
+      "images": 28
+    },
+    {
+      "slug": "design-google-drive",
+      "ok": true,
+      "size": 57310,
+      "images": 15
+    },
+    {
+      "slug": "proximity-service",
+      "ok": true,
+      "size": 114442,
+      "images": 25
+    },
+    {
+      "slug": "nearby-friends",
+      "ok": true,
+      "size": 71003,
+      "images": 15
+    },
+    {
+      "slug": "google-maps",
+      "ok": true,
+      "size": 91941,
+      "images": 22
+    },
+    {
+      "slug": "distributed-message-queue",
+      "ok": true,
+      "size": 117813,
+      "images": 37
+    },
+    {
+      "slug": "metrics-monitoring-and-alerting-system",
+      "ok": true,
+      "size": 82205,
+      "images": 23
+    },
+    {
+      "slug": "ad-click-event-aggregation",
+      "ok": true,
+      "size": 97560,
+      "images": 30
+    },
+    {
+      "slug": "hotel-reservation-system",
+      "ok": true,
+      "size": 82178,
+      "images": 20
+    },
+    {
+      "slug": "distributed-email-service",
+      "ok": true,
+      "size": 90502,
+      "images": 17
+    },
+    {
+      "slug": "s3-like-object-storage",
+      "ok": true,
+      "size": 105589,
+      "images": 28
+    },
+    {
+      "slug": "real-time-gaming-leaderboard",
+      "ok": true,
+      "size": 100716,
+      "images": 26
+    },
+    {
+      "slug": "payment-system",
+      "ok": true,
+      "size": 78739,
+      "images": 13
+    },
+    {
+      "slug": "digital-wallet",
+      "ok": true,
+      "size": 114127,
+      "images": 30
+    },
+    {
+      "slug": "stock-exchange",
+      "ok": true,
+      "size": 109143,
+      "images": 25
+    },
+    {
+      "slug": "the-learning-continues",
+      "ok": true,
+      "size": 12428,
+      "images": 0
+    }
+  ],
+  "object-oriented-design-interview": [
+    {
+      "slug": "what-is-an-object-oriented-design-interview",
+      "ok": true,
+      "size": 9415,
+      "images": 2
+    },
+    {
+      "slug": "a-framework-for-the-ood-interview",
+      "ok": true,
+      "size": 28671,
+      "images": 6
+    },
+    {
+      "slug": "oop-fundamentals",
+      "ok": true,
+      "size": 67850,
+      "images": 10
+    },
+    {
+      "slug": "design-a-parking-lot",
+      "ok": true,
+      "size": 75411,
+      "images": 17
+    },
+    {
+      "slug": "design-a-movie-ticket-booking-system",
+      "ok": false
+    },
+    {
+      "slug": "design-a-unix-file-search-system",
+      "ok": false
+    },
+    {
+      "slug": "design-a-vending-machine",
+      "ok": true,
+      "size": 61729,
+      "images": 16
+    },
+    {
+      "slug": "design-an-elevator-system",
+      "ok": true,
+      "size": 63028,
+      "images": 13
+    },
+    {
+      "slug": "design-a-grocery-store-system",
+      "ok": false
+    },
+    {
+      "slug": "design-a-tic-tac-toe-game",
+      "ok": true,
+      "size": 54644,
+      "images": 13
+    },
+    {
+      "slug": "design-a-blackjack-game",
+      "ok": true,
+      "size": 78835,
+      "images": 13
+    },
+    {
+      "slug": "design-a-shipping-locker-system",
+      "ok": false
+    },
+    {
+      "slug": "design-an-atm-system",
+      "ok": false
+    },
+    {
+      "slug": "design-a-restaurant-management-system",
+      "ok": true,
+      "size": 76125,
+      "images": 14
+    }
+  ],
+  "machine-learning-system-design-interview": [
+    {
+      "slug": "introduction-and-overview",
+      "ok": true,
+      "size": 142242,
+      "images": 24
+    },
+    {
+      "slug": "visual-search-system",
+      "ok": true,
+      "size": 186408,
+      "images": 24
+    },
+    {
+      "slug": "google-street-view-blurring-system",
+      "ok": true,
+      "size": 133922,
+      "images": 12
+    },
+    {
+      "slug": "youtube-video-search",
+      "ok": true,
+      "size": 105300,
+      "images": 19
+    },
+    {
+      "slug": "harmful-content-detection",
+      "ok": true,
+      "size": 101923,
+      "images": 19
+    },
+    {
+      "slug": "video-recommendation-system",
+      "ok": true,
+      "size": 145421,
+      "images": 26
+    },
+    {
+      "slug": "event-recommendation-system",
+      "ok": true,
+      "size": 122843,
+      "images": 22
+    },
+    {
+      "slug": "ad-click-prediction-on-social-platforms",
+      "ok": true,
+      "size": 153220,
+      "images": 18
+    },
+    {
+      "slug": "similar-listings-on-vacation-rental-platforms",
+      "ok": true,
+      "size": 122227,
+      "images": 11
+    },
+    {
+      "slug": "personalized-news-feed",
+      "ok": true,
+      "size": 80100,
+      "images": 13
+    },
+    {
+      "slug": "people-you-may-know",
+      "ok": true,
+      "size": 104845,
+      "images": 21
+    }
+  ],
+  "mobile-system-design-interview": [
+    {
+      "slug": "introduction",
+      "ok": true,
+      "size": 17061,
+      "images": 2
+    },
+    {
+      "slug": "a-framework-for-mobile-sd-interviews",
+      "ok": true,
+      "size": 11438,
+      "images": 2
+    },
+    {
+      "slug": "news-feed-app",
+      "ok": true,
+      "size": 90708,
+      "images": 9
+    },
+    {
+      "slug": "chat-app",
+      "ok": true,
+      "size": 92149,
+      "images": 14
+    },
+    {
+      "slug": "stock-trading-app",
+      "ok": true,
+      "size": 51783,
+      "images": 6
+    },
+    {
+      "slug": "pagination-library",
+      "ok": true,
+      "size": 65646,
+      "images": 2
+    },
+    {
+      "slug": "hotel-reservation-app",
+      "ok": true,
+      "size": 57070,
+      "images": 6
+    },
+    {
+      "slug": "google-drive-app",
+      "ok": true,
+      "size": 57261,
+      "images": 7
+    },
+    {
+      "slug": "youtube-app",
+      "ok": true,
+      "size": 70149,
+      "images": 7
+    },
+    {
+      "slug": "mobile-system-design-building-blocks",
+      "ok": true,
+      "size": 185975,
+      "images": 16
+    },
+    {
+      "slug": "quick-reference-cheat-sheet-for-msd-interview",
+      "ok": true,
+      "size": 9445,
+      "images": 0
+    }
+  ],
+  "generative-ai-system-design-interview": [
+    {
+      "slug": "introduction-and-overview",
+      "ok": true,
+      "size": 146508,
+      "images": 24
+    },
+    {
+      "slug": "gmail-smart-compose",
+      "ok": true,
+      "size": 151182,
+      "images": 45
+    },
+    {
+      "slug": "google-translate",
+      "ok": true,
+      "size": 96660,
+      "images": 28
+    },
+    {
+      "slug": "chatgpt-personal-assistant-chatbot",
+      "ok": true,
+      "size": 266273,
+      "images": 43
+    },
+    {
+      "slug": "image-captioning",
+      "ok": true,
+      "size": 67058,
+      "images": 18
+    },
+    {
+      "slug": "retrieval-augmented-generation",
+      "ok": true,
+      "size": 106045,
+      "images": 28
+    },
+    {
+      "slug": "realistic-face-generation",
+      "ok": true,
+      "size": 148209,
+      "images": 21
+    },
+    {
+      "slug": "high-resolution-image-synthesis",
+      "ok": true,
+      "size": 104274,
+      "images": 17
+    },
+    {
+      "slug": "text-to-image-generation",
+      "ok": true,
+      "size": 170953,
+      "images": 24
+    },
+    {
+      "slug": "personalized-headshot-generation",
+      "ok": true,
+      "size": 94316,
+      "images": 19
+    },
+    {
+      "slug": "text-to-video-generation",
+      "ok": true,
+      "size": 78822,
+      "images": 25
+    }
+  ],
+  "coding-interview-patterns": [
+    {
+      "slug": "introduction-to-two-pointers",
+      "ok": true,
+      "size": 18604,
+      "images": 8
+    },
+    {
+      "slug": "pair-sum-sorted",
+      "ok": true,
+      "size": 25242,
+      "images": 8
+    },
+    {
+      "slug": "triplet-sum",
+      "ok": true,
+      "size": 40974,
+      "images": 9
+    },
+    {
+      "slug": "is-palindrome-valid",
+      "ok": true,
+      "size": 25766,
+      "images": 11
+    },
+    {
+      "slug": "largest-container",
+      "ok": true,
+      "size": 29319,
+      "images": 11
+    },
+    {
+      "slug": "shift-zeros-to-the-end",
+      "ok": true,
+      "size": 31423,
+      "images": 16
+    },
+    {
+      "slug": "next-lexicographical-sequence",
+      "ok": true,
+      "size": 31076,
+      "images": 14
+    },
+    {
+      "slug": "introduction-to-hash-maps-and-sets",
+      "ok": true,
+      "size": 14418,
+      "images": 3
+    },
+    {
+      "slug": "pair-sum-unsorted",
+      "ok": true,
+      "size": 24918,
+      "images": 8
+    },
+    {
+      "slug": "verify-sudoku-board",
+      "ok": true,
+      "size": 30533,
+      "images": 13
+    },
+    {
+      "slug": "zero-striping",
+      "ok": true,
+      "size": 50370,
+      "images": 16
+    },
+    {
+      "slug": "longest-chain-of-consecutive-numbers",
+      "ok": true,
+      "size": 28590,
+      "images": 6
+    },
+    {
+      "slug": "geometric-sequence-triplets",
+      "ok": true,
+      "size": 45686,
+      "images": 17
+    },
+    {
+      "slug": "introduction-to-linked-lists",
+      "ok": true,
+      "size": 15247,
+      "images": 9
+    },
+    {
+      "slug": "linked-list-reversal",
+      "ok": true,
+      "size": 44750,
+      "images": 25
+    },
+    {
+      "slug": "remove-the-kth-last-node-from-a-linked-list",
+      "ok": true,
+      "size": 24766,
+      "images": 13
+    },
+    {
+      "slug": "linked-list-intersection",
+      "ok": true,
+      "size": 19950,
+      "images": 9
+    },
+    {
+      "slug": "lru-cache",
+      "ok": true,
+      "size": 56442,
+      "images": 20
+    },
+    {
+      "slug": "palindromic-linked-list",
+      "ok": false
+    },
+    {
+      "slug": "flatten-a-multi-level-linked-list",
+      "ok": false
+    },
+    {
+      "slug": "introduction-to-fast-and-slow-pointers",
+      "ok": false
+    },
+    {
+      "slug": "linked-list-loop",
+      "ok": false
+    },
+    {
+      "slug": "linked-list-midpoint",
+      "ok": false
+    },
+    {
+      "slug": "happy-number",
+      "ok": false
+    },
+    {
+      "slug": "introduction-to-sliding-windows",
+      "ok": false
+    },
+    {
+      "slug": "substring-anagrams",
+      "ok": false
+    },
+    {
+      "slug": "longest-substring-with-unique-characters",
+      "ok": false
+    },
+    {
+      "slug": "longest-uniform-substring-after-replacements",
+      "ok": false
+    },
+    {
+      "slug": "introduction-to-binary-search",
+      "ok": false
+    },
+    {
+      "slug": "find-the-insertion-index",
+      "ok": false
+    },
+    {
+      "slug": "first-and-last-occurrences-of-a-number",
+      "ok": false
+    },
+    {
+      "slug": "cutting-wood",
+      "ok": false
+    },
+    {
+      "slug": "find-the-target-in-a-rotated-sorted-array",
+      "ok": false
+    },
+    {
+      "slug": "find-the-median-from-two-sorted-arrays",
+      "ok": false
+    },
+    {
+      "slug": "matrix-search",
+      "ok": false
+    },
+    {
+      "slug": "local-maxima-in-array",
+      "ok": false
+    },
+    {
+      "slug": "weighted-random-selection",
+      "ok": false
+    },
+    {
+      "slug": "introduction-to-stacks",
+      "ok": false
+    },
+    {
+      "slug": "valid-parenthesis-expression",
+      "ok": false
+    },
+    {
+      "slug": "next-largest-number-to-the-right",
+      "ok": false
+    },
+    {
+      "slug": "evaluate-expression",
+      "ok": false
+    },
+    {
+      "slug": "repeated-removal-of-adjacent-duplicates",
+      "ok": false
+    },
+    {
+      "slug": "implement-a-queue-using-stacks",
+      "ok": false
+    },
+    {
+      "slug": "maximums-of-sliding-window",
+      "ok": false
+    },
+    {
+      "slug": "introduction-to-heaps",
+      "ok": false
+    },
+    {
+      "slug": "k-most-frequent-strings",
+      "ok": false
+    },
+    {
+      "slug": "combine-sorted-linked-lists",
+      "ok": false
+    },
+    {
+      "slug": "median-of-an-integer-stream",
+      "ok": false
+    },
+    {
+      "slug": "sort-a-k-sorted-array",
+      "ok": false
+    },
+    {
+      "slug": "introduction-to-intervals",
+      "ok": false
+    },
+    {
+      "slug": "merge-overlapping-intervals",
+      "ok": false
+    },
+    {
+      "slug": "identify-all-interval-overlaps",
+      "ok": false
+    },
+    {
+      "slug": "largest-overlap-of-intervals",
+      "ok": false
+    },
+    {
+      "slug": "introduction-to-prefix-sums",
+      "ok": false
+    },
+    {
+      "slug": "sum-between-range",
+      "ok": false
+    },
+    {
+      "slug": "k-sum-subarrays",
+      "ok": false
+    },
+    {
+      "slug": "product-array-without-current-element",
+      "ok": false
+    },
+    {
+      "slug": "introduction-to-trees",
+      "ok": false
+    },
+    {
+      "slug": "invert-binary-tree",
+      "ok": false
+    },
+    {
+      "slug": "balanced-binary-tree-validation",
+      "ok": false
+    },
+    {
+      "slug": "rightmost-nodes-of-a-binary-tree",
+      "ok": false
+    },
+    {
+      "slug": "widest-binary-tree-level",
+      "ok": false
+    },
+    {
+      "slug": "binary-search-tree-validation",
+      "ok": false
+    },
+    {
+      "slug": "lowest-common-ancestor",
+      "ok": false
+    },
+    {
+      "slug": "build-binary-tree-from-preorder-and-inorder-traversals",
+      "ok": false
+    },
+    {
+      "slug": "maximum-sum-of-a-continuous-path-in-a-binary-tree",
+      "ok": false
+    },
+    {
+      "slug": "binary-tree-symmetry",
+      "ok": false
+    },
+    {
+      "slug": "binary-tree-columns",
+      "ok": false
+    },
+    {
+      "slug": "kth-smallest-number-in-a-binary-search-tree",
+      "ok": false
+    },
+    {
+      "slug": "serialize-and-deserialize-a-binary-tree",
+      "ok": false
+    },
+    {
+      "slug": "introduction-to-tries",
+      "ok": false
+    },
+    {
+      "slug": "design-a-trie",
+      "ok": false
+    },
+    {
+      "slug": "insert-and-search-words-with-wildcards",
+      "ok": false
+    },
+    {
+      "slug": "find-all-words-on-a-board",
+      "ok": false
+    },
+    {
+      "slug": "introduction-to-graphs",
+      "ok": false
+    },
+    {
+      "slug": "graph-deep-copy",
+      "ok": false
+    },
+    {
+      "slug": "count-islands",
+      "ok": false
+    },
+    {
+      "slug": "matrix-infection",
+      "ok": false
+    },
+    {
+      "slug": "bipartite-graph-validation",
+      "ok": false
+    },
+    {
+      "slug": "longest-increasing-path",
+      "ok": false
+    },
+    {
+      "slug": "shortest-transformation-sequence",
+      "ok": false
+    },
+    {
+      "slug": "merging-communities",
+      "ok": false
+    },
+    {
+      "slug": "prerequisites",
+      "ok": false
+    },
+    {
+      "slug": "shortest-path",
+      "ok": false
+    },
+    {
+      "slug": "connect-the-dots",
+      "ok": false
+    },
+    {
+      "slug": "introduction-to-backtracking",
+      "ok": false
+    },
+    {
+      "slug": "find-all-permutations",
+      "ok": false
+    },
+    {
+      "slug": "find-all-subsets",
+      "ok": false
+    },
+    {
+      "slug": "n-queens",
+      "ok": false
+    },
+    {
+      "slug": "combinations-of-a-sum",
+      "ok": false
+    },
+    {
+      "slug": "phone-keypad-combinations",
+      "ok": false
+    },
+    {
+      "slug": "introduction-to-dynamic-programming",
+      "ok": false
+    },
+    {
+      "slug": "climbing-stairs",
+      "ok": false
+    },
+    {
+      "slug": "minimum-coin-combination",
+      "ok": false
+    },
+    {
+      "slug": "matrix-pathways",
+      "ok": false
+    },
+    {
+      "slug": "neighborhood-burglary",
+      "ok": false
+    },
+    {
+      "slug": "longest-common-subsequence",
+      "ok": false
+    },
+    {
+      "slug": "longest-palindrome-in-a-string",
+      "ok": false
+    },
+    {
+      "slug": "maximum-subarray-sum",
+      "ok": false
+    },
+    {
+      "slug": "01-knapsack",
+      "ok": false
+    },
+    {
+      "slug": "largest-square-in-a-matrix",
+      "ok": false
+    },
+    {
+      "slug": "introduction-to-greedy-algorithms",
+      "ok": false
+    },
+    {
+      "slug": "jump-to-the-end",
+      "ok": false
+    },
+    {
+      "slug": "gas-stations",
+      "ok": false
+    },
+    {
+      "slug": "candies",
+      "ok": false
+    },
+    {
+      "slug": "introduction-to-sort-and-search",
+      "ok": false
+    },
+    {
+      "slug": "sort-linked-list",
+      "ok": false
+    },
+    {
+      "slug": "sort-array",
+      "ok": false
+    },
+    {
+      "slug": "kth-largest-integer",
+      "ok": false
+    },
+    {
+      "slug": "dutch-national-flag",
+      "ok": false
+    },
+    {
+      "slug": "introduction-to-bit-manipulation",
+      "ok": false
+    },
+    {
+      "slug": "hamming-weights-of-integers",
+      "ok": false
+    },
+    {
+      "slug": "lonely-integer",
+      "ok": false
+    },
+    {
+      "slug": "swap-odd-and-even-bits",
+      "ok": false
+    },
+    {
+      "slug": "introduction-to-math-and-geometry",
+      "ok": false
+    },
+    {
+      "slug": "spiral-traversal",
+      "ok": false
+    },
+    {
+      "slug": "reverse-32-bit-integer",
+      "ok": false
+    },
+    {
+      "slug": "maximum-collinear-points",
+      "ok": false
+    },
+    {
+      "slug": "the-josephus-problem",
+      "ok": false
+    },
+    {
+      "slug": "triangle-numbers",
+      "ok": false
+    }
+  ]
+}
