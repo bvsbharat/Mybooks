@@ -23,13 +23,13 @@ export default function CourseCard({ course }: CourseCardProps) {
       )}
 
       <div
-        className="h-48 relative overflow-hidden"
+        className="h-48 flex items-center justify-center overflow-hidden"
         style={{ backgroundColor: course.color }}
       >
         <img
           src={course.image}
           alt={course.title}
-          className="w-full h-full object-fit"
+          className="w-full h-full object-contain p-2"
         />
       </div>
 
